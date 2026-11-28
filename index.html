@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <meta
+      name="description"
+      content="Alex Morgan is a product-minded frontend developer creating thoughtful digital experiences."
+    />
+    <title>Alex Morgan — Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Alex Morgan home">am<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="availability-dot"></span> AVAILABLE FOR SELECT PROJECTS</p>
+            <h1 id="hero-title">Building digital<br />things with <span>purpose.</span></h1>
+            <p class="hero-description">
+              Hey, I'm Alex — a frontend developer who turns complex ideas into clear, engaging
+              experiences for the web.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
+              <a class="text-link" href="#about">A little about me <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-meta">
+              <span>BASED IN BROOKLYN, NY</span>
+              <span class="meta-divider"></span>
+              <span>WORKING WORLDWIDE</span>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Abstract portrait illustration">
+            <div class="art-orbit orbit-one"></div>
+            <div class="art-orbit orbit-two"></div>
+            <div class="art-sun"></div>
+            <div class="art-portrait">
+              <div class="portrait-hair"></div>
+              <div class="portrait-face">
+                <span class="portrait-eye eye-left"></span>
+                <span class="portrait-eye eye-right"></span>
+                <span class="portrait-nose"></span>
+                <span class="portrait-smile"></span>
+              </div>
+              <div class="portrait-neck"></div>
+              <div class="portrait-shirt"></div>
+            </div>
+            <div class="art-tag tag-top">DESIGN<br />MINDED</div>
+            <div class="art-tag tag-bottom">CODE<br />DRIVEN</div>
+            <span class="art-star star-one">✳</span>
+            <span class="art-star star-two">✳</span>
+            <div class="art-caption">A little creativity<br />goes a long way.</div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section class="section about-section" id="about" aria-labelledby="about-title">
+        <div class="container section-grid">
+          <div>
+            <p class="section-kicker">01 / A LITTLE INTRO</p>
+            <h2 class="section-title" id="about-title">Curiosity is<br />my <span>superpower.</span></h2>
+          </div>
+          <div class="about-copy">
+            <p class="lead">
+              I’m a developer, collaborator, and lifelong learner who believes the best work
+              happens when thoughtful design meets well-crafted code.
+            </p>
+            <p>
+              Over the past 5 years, I’ve partnered with independent founders and ambitious teams
+              to bring useful, delightful products to life. I love the details: the tiny interaction
+              that makes a page feel right, and the solid foundations that keep it fast and
+              accessible.
+            </p>
+            <a class="text-link" href="#contact">More about working together <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="container values-row" aria-label="What I value">
+          <div class="value-item"><span>01</span><strong>Curious by default</strong></div>
+          <div class="value-item"><span>02</span><strong>Thoughtful by design</strong></div>
+          <div class="value-item"><span>03</span><strong>Better, together</strong></div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">02 / WHAT I BRING</p>
+              <h2 class="section-title" id="skills-title">A balanced<br />toolkit<span>.</span></h2>
+            </div>
+            <p class="heading-aside">
+              From the first sketch to the final pixel, I enjoy making the whole experience feel
+              considered.
+            </p>
+          </div>
+          <div class="skills-layout">
+            <div class="skill-bars">
+              <div class="skill" data-level="92">
+                <div class="skill-label"><span>HTML &amp; CSS</span><span>92%</span></div>
+                <div class="skill-track"><span class="skill-fill"></span></div>
+              </div>
+              <div class="skill" data-level="86">
+                <div class="skill-label"><span>JavaScript</span><span>86%</span></div>
+                <div class="skill-track"><span class="skill-fill"></span></div>
+              </div>
+              <div class="skill" data-level="82">
+                <div class="skill-label"><span>React</span><span>82%</span></div>
+                <div class="skill-track"><span class="skill-fill"></span></div>
+              </div>
+              <div class="skill" data-level="78">
+                <div class="skill-label"><span>UI &amp; Interaction Design</span><span>78%</span></div>
+                <div class="skill-track"><span class="skill-fill"></span></div>
+              </div>
+            </div>
+            <div class="toolbox">
+              <p class="toolbox-label">MY TOOLBOX</p>
+              <div class="tool-tags">
+                <span>TypeScript</span><span>Next.js</span><span>Figma</span>
+                <span>Git</span><span>Tailwind</span><span>Accessibility</span>
+                <span>Responsive UI</span><span>Design systems</span>
+              </div>
+              <div class="toolbox-note"><span aria-hidden="true">✳</span> Always learning something new.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading project-heading">
+            <div>
+              <p class="section-kicker">03 / A FEW FAVORITES</p>
+              <h2 class="section-title" id="projects-title">Selected<br />work<span>.</span></h2>
+            </div>
+            <p class="heading-aside">A handful of collaborations, experiments, and ideas brought to life.</p>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-large">
+              <div class="project-visual visual-kinfolk">
+                <div class="mock-browser"><span></span><span></span><span></span></div>
+                <div class="kinfolk-copy"><small>THE SLOW LIVING CLUB</small><strong>Make room<br />for what matters.</strong><span>Discover the collection ↗</span></div>
+                <div class="kinfolk-shape shape-one"></div><div class="kinfolk-shape shape-two"></div>
+              </div>
+              <div class="project-info">
+                <div><h3>Kinfolk Goods</h3><p>E-commerce · Frontend development</p></div>
+                <a class="project-arrow" href="#contact" aria-label="Ask about Kinfolk Goods project">↗</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-pulse">
+                <div class="pulse-card"><span>YOUR WEEK, IN FOCUS</span><strong>One thing<br />at a time.</strong><div class="pulse-lines"><i></i><i></i><i></i></div><b>+ Make a plan</b></div>
+                <div class="pulse-orb"></div>
+              </div>
+              <div class="project-info">
+                <div><h3>Pulse Planner</h3><p>Product design · Web app</p></div>
+                <a class="project-arrow" href="#contact" aria-label="Ask about Pulse Planner project">↗</a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-fieldnotes">
+                <div class="fieldnotes-label">FIELD<br />NOTES</div>
+                <div class="fieldnotes-circle"></div>
+                <div class="fieldnotes-caption">A journal for<br />the in-between.</div>
+                <span class="fieldnotes-mark">✳</span>
+              </div>
+              <div class="project-info">
+                <div><h3>Fieldnotes Journal</h3><p>Brand site · Creative development</p></div>
+                <a class="project-arrow" href="#contact" aria-label="Ask about Fieldnotes Journal project">↗</a>
+              </div>
+            </article>
+          </div>
+          <p class="projects-footnote">Have something in mind? <a href="#contact">Let's make it happen ↗</a></p>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="section-kicker">04 / YOUR TURN</p>
+            <h2 class="section-title" id="contact-title">Got a good<br />feeling<span>?</span></h2>
+            <p class="contact-intro">Tell me what you're dreaming up. I’d love to hear about it.</p>
+            <a class="email-link" href="mailto:hello@alexmorgan.dev">hello@alexmorgan.dev <span aria-hidden="true">↗</span></a>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" required />
+              <span class="field-error" id="name-error"></span>
+            </div>
+            <div class="form-row">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required />
+              <span class="field-error" id="email-error"></span>
+            </div>
+            <div class="form-row">
+              <label for="message">A little about your project</label>
+              <textarea id="message" name="message" rows="3" placeholder="I'd love to talk about..." required></textarea>
+              <span class="field-error" id="message-error"></span>
+            </div>
+            <button class="button button-dark submit-button" type="submit">Send your note <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">This demo form validates your details locally; it doesn't send or store messages.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home" aria-label="Back to top">am<span>.</span></a>
+        <p>Designed with care. Built with intention.</p>
+        <a class="back-top" href="#home">BACK TO TOP ↑</a>
+        <span class="copyright">© <span id="year"></span> ALEX MORGAN</span>
+      </div>
+    </footer>
+  </body>
+</html>
